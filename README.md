@@ -19,6 +19,10 @@ No install, no account, no build step. Everything runs in your browser; nothing 
 - **English and Chinese** interface; Chinese names and titles render with Noto Sans SC.
 - Your last settings are remembered in your browser.
 
+## Presets
+
+- [`beyond-harvard/`](beyond-harvard/) is the English lower-third template for the Beyond Harvard podcast: crimson card, round Beyond Harvard logo, fixed brand styling. Live at `/lower-thirds/beyond-harvard/` once GitHub Pages is on.
+
 ## Use it
 
 Open the GitHub Pages link for this repository, or download the repo and open `index.html` in any modern browser.
@@ -49,12 +53,13 @@ index.html              the whole app (HTML, CSS and JavaScript)
 assets/default-logo.js  default logo as a data URI
 assets/lunaryx-icon.png Lunaryx icon (transparent)
 assets/lunaryx-logo.png Lunaryx stacked logo (transparent)
+beyond-harvard/         Beyond Harvard preset (self-contained page)
 docs/screenshot.png     README screenshot
 ```
 
 ## License
 
-The code is released under the [MIT License](LICENSE). The Lunaryx name and logo are trademarks of Lunaryx and are not covered by the MIT License; replace them with your own branding if you fork this project.
+The code is released under the [MIT License](LICENSE). The Lunaryx and Beyond Harvard names and logos are trademarks of their owners and are not covered by the MIT License; replace them with your own branding if you fork this project.
 
 ---
 
@@ -71,5 +76,7 @@ The code is released under the [MIT License](LICENSE). The Lunaryx name and logo
 - 画幅：9:16、16:9、1:1；位置：左下、中下偏上、左上、右下，并可调整卡片大小。
 - 导出：全画面透明 PNG（姓名条已在对应位置），或裁切好的单独卡片。
 - 中英文界面切换，中文名字和身份用思源黑体（Noto Sans SC）显示。
+
+**预设：**`beyond-harvard/` 文件夹是 Beyond Harvard 播客的英文姓名条模板（酒红卡片、圆形 logo、固定品牌样式）。
 
 **用 GitHub Pages 发布：**仓库 Settings → Pages → Deploy from a branch → 选 `main` 和 `/ (root)` → 保存，一分钟后即可通过 `https://<用户名>.github.io/<仓库名>/` 访问。
